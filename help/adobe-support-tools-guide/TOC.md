@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 5c224ff05365a96b1259adcde2bea70061fe27e5
+source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
 workflow-type: tm+mt
-source-wordcount: '397'
+source-wordcount: '403'
 ht-degree: 2%
 ---
 # Adobe支援與工具指南 {#adobe-support-tools-guide}
@@ -21,7 +21,7 @@ ht-degree: 2%
 - [向上呈報管理](/help/adobe-support-tools-guide/escalation-management.md)
 - [系統分析](/help/adobe-support-tools-guide/system-insights.md)
 - Experience League支援入口網站 — 新使用者介面 {#exl-new-ui}
-  - [概觀](/help/adobe-support-tools-guide/exl-new-ui-overview.md)
+  - [概覽](/help/adobe-support-tools-guide/exl-new-ui-overview.md)
   - [建立及管理支援案例](/help/adobe-support-tools-guide/exl-new-ui-support-cases.md)
 - [Adobe支援語音助理 — 下班後與週末支援（日本）](/help/adobe-support-tools-guide/adobe-support-voice-assistant.md)
 - Adobe Admin Console {#adobe-admin-console}
@@ -35,7 +35,7 @@ ht-degree: 2%
   - [採用全域管理](adobe-admin-console/adopt-global-administration.md)
   - [管理組織階層](adobe-admin-console/set-up-organizations.md)
   - [為多個組織和產品建立授權指派報告](adobe-admin-console/create-license-assignment-reports-for-multiple-organizations.md)
-  - [在Global Admin Console中選取組織](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
+  - [Select在Global Admin Console中的組織](adobe-admin-console/select-an-organization-in-the-global-admin-console.md)
   - [管理管理員](adobe-admin-console/manage-administrators.md)
   - [在Global Admin Console中管理產品設定檔](adobe-admin-console/manage-product-profiles.md)
   - [在Global Admin Console中更新組織原則](adobe-admin-console/update-policies.md)
@@ -53,8 +53,9 @@ ht-degree: 2%
   - [常見問題集](faq.md)
 - Adobe Commerce支援 {#adobe-commerce-support}
   - [Adobe Commerce支援概述](adobe-commerce-support/adobe-commerce-support-overview.md)
+  - [雲端基礎結構上的Adobe Commerce常見問題集](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Adobe Commerce假日整備 {#adobe-commerce-holiday-readiness}
-    - [概觀](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
+    - [概覽](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [效能最佳化](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
     - [最佳實務和穩定性](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/best-practices-stability.md)
     - [監視和可觀察性](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/monitoring-observability.md)
