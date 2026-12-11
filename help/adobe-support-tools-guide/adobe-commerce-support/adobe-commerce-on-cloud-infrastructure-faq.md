@@ -347,7 +347,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 要求帳戶擁有者將您新增至New Relic中的&#x200B;**管理** > **使用者管理**&#x200B;下。
 
-- **多個帳戶：**&#x200B;使用帳戶切換器選取正確的帳戶。 檢視登入](https://knowledge.newrelic.com/s/article/Multiple-Accounts-Found-when-logging-in)時找到[多個帳戶。
+- **多個帳戶：**&#x200B;使用帳戶切換器選取正確的帳戶。 檢視登入[&#128279;](https://knowledge.newrelic.com/s/article/Multiple-Accounts-Found-when-logging-in)時找到多個帳戶。
 - **找不到Nerdlet：**&#x200B;應用程式可能未啟用，或您的使用者可能只有「基本」存取權。
 - **未設定專案，或帳戶擁有者無法存取專案：**&#x200B;請連絡您的Adobe客戶技術顧問(CTA)，或提交支援票證以取得設定協助。
 
