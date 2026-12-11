@@ -56,7 +56,7 @@ ht-degree: 0%
 
 Adobe處理基礎架構端的變更。 您的團隊必須視需要更新`.magento/services.yaml`和`.magento.app.yaml`，然後部署專案組態，讓變更生效。
 
-請參閱[設定服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)。
+請參閱[設定服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure/service/services-yaml)。
 
 #### 我可以預先排程Pro測試服務變更嗎？
 
@@ -70,7 +70,7 @@ Adobe處理基礎架構端的變更。 您的團隊必須視需要更新`.magent
 - 在考量已排程的變更之前，請等待Adobe支援的最終確認。
 - Adobe建議在變更期間使用維護模式。
 
-請參閱[更新服務最佳實務](https://experienceleague.adobe.com/en/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)。
+請參閱[更新服務最佳實務](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/implementation-playbook/best-practices/maintenance/update-services)。
 
 ### &#x200B;2. 服務升級和應用程式責任
 
@@ -88,7 +88,7 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 - 某些資料庫升級必須先升級作業系統。
 - 在Pro Staging中測試合併變更，然後透過Adobe支援確認生產計畫與維護視窗。
 
-請參閱[升級Commerce版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)。
+請參閱[升級Commerce版本](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)。
 
 #### 我可以自行升級Pro Integration中的服務嗎？
 
@@ -108,13 +108,13 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 
 您的產品和目錄資料儲存在Commerce資料庫中，而不是OpenSearch中，因此是安全的。 但是，搜尋索引無法可靠地傳遞，必須在升級後以完整重新索引重建。 在重新索引完成之前，搜尋和類別結果中可能會遺漏產品，因此請將升級和重新索引排程在非尖峰時段。 重新索引時間取決於目錄大小，從小型目錄的分鐘數到大型目錄的數小時。
 
-請參閱[設定OpenSearch服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/opensearch)。
+請參閱[設定OpenSearch服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure/service/opensearch)。
 
 #### 從Redis移至Valkey時，是否會保留我的工作階段和快取？
 
 沒有。 將交換器視為建立新的快取。 我們不保證會保留現有的快取和工作階段資料，而且使用者會在移轉後登出。 針對低流量視窗計畫變更。
 
-請參閱[設定Valkey服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/service/valkey)。
+請參閱[設定Valkey服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure/service/valkey)。
 
 ### &#x200B;3. 停機與升級準備
 
@@ -126,7 +126,7 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 
 來自您團隊或實作合作夥伴的工程師必須在排程的生產升級視窗中保持連線，並且可供使用，以協調Adobe支援、啟用維護模式並視需要部署，以及驗證關鍵應用程式和業務工作流程。 在低流量期間進行排程或啟用維護模式不會取代此要求。
 
-檢視升級期間的[客戶可用性](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)。
+檢視升級期間的[客戶可用性](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version#customer-availability-during-upgrades)。
 
 #### 店面和管理員是否仍可繼續使用？
 
@@ -149,7 +149,7 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 
 在Adobe完成服務變更後部署環境，即使Commerce應用程式版本未變更。 針對OpenSearch，計畫完整重新索引。 對於RabbitMQ，請重新部署以重新初始化訊息佇列。 然後在考慮升級完成之前，讓您的團隊測試店面、管理員和關鍵應用程式工作流程。
 
-請參閱[升級Commerce版本](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)。
+請參閱[升級Commerce版本](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/upgrade/commerce-version)。
 
 ### &#x200B;4. 作業系統維護
 
@@ -175,7 +175,7 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 
 基於安全理由，Adobe不會共用特定封裝詳細資訊。 所有更新都會根據Adobe Commerce系統需求進行驗證。
 
-請參閱[系統需求](https://experienceleague.adobe.com/en/docs/commerce-operations/installation-guide/system-requirements)。
+請參閱[系統需求](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/installation-guide/system-requirements)。
 
 ### &#x200B;5. 備份與復原
 
@@ -183,13 +183,13 @@ Adobe會升級Pro測試和生產環境的基礎結構服務，例如MariaDB、Va
 
 降級或回覆並非標準做法，且為最後手段。 在評估風險和復原計畫後，Adobe會審查其是否技術上可行和適當；提交支援票證以討論選項。 降級資料庫服務一開始是空的，因此您的團隊必須從客戶建立的資料庫備份或傾印還原資料。 在升級之前，請建立和驗證您的資料庫和程式碼備份，並啟用與Adobe支援協調的維護模式。
 
-請參閱雲端上的[備份（快照）：常見問題集](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)。
+請參閱雲端上的[備份（快照）：常見問題集](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/faq/backup-snapshot-on-cloud-faq#preparing-for-an-upgrade)。
 
 #### 如何建立手動備份？
 
-若為Starter and Pro整合，請從Cloud Console建立手動備份，或從Cloud CLI建立快照。 您必須擁有環境的[管理員角色](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/user-access)。 手動備份可在7天內回覆。
+若為Starter and Pro整合，請從Cloud Console建立手動備份，或從Cloud CLI建立快照。 您必須擁有環境的[管理員角色](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/user-access)。 手動備份可在7天內回覆。
 
-對於Pro Staging和Production，當您需要單獨的手動資料庫備份時，請建立資料庫傾印。 您的團隊負責建立和還原資料庫傾印；Adobe/Platform不會執行這些客戶管理的傾印/還原操作。 請參閱[備份資料庫](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)。
+對於Pro Staging和Production，當您需要單獨的手動資料庫備份時，請建立資料庫傾印。 您的團隊負責建立和還原資料庫傾印；Adobe/Platform不會執行這些客戶管理的傾印/還原操作。 請參閱[備份資料庫](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)。
 
 您也可以直接在Pro Staging和生產叢集上備份程式碼。 下列命令會從列出的應用程式和專案路徑在`var/support`下建立壓縮封存，同時排除`pub/media`。 它不會備份資料庫；必要時會建立個別的資料庫傾印。 依賴封存之前，請先檢閱專案中包含的路徑和排除專案。 在終端機中執行命令，針對您要包含或排除的資料夾或路徑進行調整：
 
@@ -198,7 +198,7 @@ mkdir -p var/support
 /usr/bin/nice -n 15 /bin/tar -czhf var/support/code-$(date +"%Y%m%d%H%M%p").tar.gz app bin composer.* dev lib pub/*.php pub/errors setup vendor --exclude='pub/media'
 ```
 
-請參閱[備份管理](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)。
+請參閱[備份管理](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/storage/snapshots)。
 
 #### 如何請求從自動備份還原？
 
@@ -210,7 +210,7 @@ mkdir -p var/support
 
 對於合格的手動快照還原，Experience League提供從大約1小時（60 GB資料庫）到五個小時（超過200 GB資料庫）的範例。 這些是還原預估，而非保證，而且手動快照還原不適用於Pro Staging或生產環境。
 
-請參閱[備份資料庫](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)。
+請參閱[備份資料庫](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/storage/database-dump)。
 
 ### &#x200B;6. 容量、儲存和自動擴充
 
@@ -218,7 +218,7 @@ mkdir -p var/support
 
 如果您使用標準大小的Pro Integration環境，可以透過Adobe Commerce支援請求升級至Enhanced Integration。
 
-增強型整合可提供更多資源，但可能無法解決所有效能問題。 權益取決於應用程式的資源需求。 如需整合環境效能實務，請參閱[整合環境指引](https://experienceleague.adobe.com/en/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)。
+增強型整合可提供更多資源，但可能無法解決所有效能問題。 權益取決於應用程式的資源需求。 如需整合環境效能實務，請參閱[整合環境指引](https://experienceleague.adobe.com/zh-hant/docs/commerce-cloud-service/user-guide/architecture/starter-architecture?lang=en#integration-environment)。
 
 請參閱[整合環境增強功能要求](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-27242)。
 
@@ -253,7 +253,7 @@ Adobe會將增加和回傳都排程至原始大小，並要求您確認。
 
 啟用自動縮放後，傳出流量會來自服務節點IP。 據此更新協力廠商允許清單。 在規劃的高流量事件之前繼續請求容量。
 
-請參閱[縮放架構](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture)和[自動縮放](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/autoscaling)。
+請參閱[縮放架構](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/architecture/scaled-architecture)和[自動縮放](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/architecture/autoscaling)。
 
 #### 水準自動縮放啟用需要多久時間，以及哪些會觸發縮放？
 
@@ -282,7 +282,7 @@ Adobe會將增加和回傳都排程至原始大小，並要求您確認。
 
 後續的磁碟增加可能會受到AWS冷卻期間的限制。 在請求再次增加服務之前，請先與Adobe支援確認時間。
 
-請參閱[管理磁碟空間](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)。
+請參閱[管理磁碟空間](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/storage/manage-disk-space)。
 
 ### &#x200B;7. 網域和憑證
 
@@ -297,7 +297,7 @@ Adobe新增網域後，使用每個主機名稱所需的記錄型別來設定DNS
 
 如果您同時設定Apex網域和子網域，請為每個設定適當的記錄。 如果您的DNS區域具有限制性的CAA原則，它必須允許Let&#39;s Encrypt簽發憑證。
 
-請參閱[啟動檢查清單](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/launch/checklist)。
+請參閱[啟動檢查清單](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/launch/checklist)。
 
 #### SSL憑證布建需要多久時間？
 
@@ -307,7 +307,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 如果憑證驗證失敗，請檢查DNS記錄是否符合Adobe提供的值。 如果您的DNS區域具有限制性的CAA原則，請確認它允許Let&#39;s Encrypt。
 
-請參閱[SSL (TLS)憑證常見問題集](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq)。
+請參閱[SSL (TLS)憑證常見問題集](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/how-to/ssl-tls-certificates-for-magento-commerce-cloud-faq)。
 
 #### 我可以使用自己的SSL憑證嗎？
 
@@ -321,7 +321,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 - **續約：**&#x200B;在到期前30天以上續約。 否則，Adobe的自動化會將自訂憑證取代為Let&#39;s Encrypt憑證。
 - **萬用字元憑證：**&#x200B;僅支援為自訂憑證。
 
-請參閱[自訂SSL憑證到期資訊](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)。
+請參閱[自訂SSL憑證到期資訊](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/custom-ssl-certificate-expiration-information)。
 
 ### &#x200B;8. 存取與連線能力
 
@@ -331,7 +331,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 #### 在哪裡可以找到第三方允許清單的傳出IP位址？
 
-這取決於環境。 若要整合，請使用[地區IP位址](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)上已發佈的地區IP位址。 對於Pro Staging and Production，視專案架構而定，輸出流量可能會使用節點位址或透過核心或服務節點的NAT型輸出。 在更新協力廠商允許清單之前，請要求Adobe支援確認適用於您環境的傳出IP位址。 如果已啟用自動縮放，請確認是否還需要服務節點IP。 如果您需要協助，請開啟支援案例。
+這取決於環境。 若要整合，請使用[地區IP位址](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/regional-ip-addresses)上已發佈的地區IP位址。 對於Pro Staging and Production，視專案架構而定，輸出流量可能會使用節點位址或透過核心或服務節點的NAT型輸出。 在更新協力廠商允許清單之前，請要求Adobe支援確認適用於您環境的傳出IP位址。 如果已啟用自動縮放，請確認是否還需要服務節點IP。 如果您需要協助，請開啟支援案例。
 
 #### 為什麼我的管理員中有403個錯誤？
 
@@ -339,7 +339,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 #### 如何設定AWS PrivateLink？
 
-提交支援票證並附上您的專案ID、AWS帳戶ID、端點服務名稱以及您需要的連線埠（例如MySQL為3306）。 Adobe和您的團隊會各自完成連線的一側，然後您接受擱置的連線。 設定通常需要幾個工作日。 如需必要條件和設定詳細資料，請參閱[PrivateLink服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/privatelink-service)。
+提交支援票證並附上您的專案ID、AWS帳戶ID、端點服務名稱以及您需要的連線埠（例如MySQL為3306）。 Adobe和您的團隊會各自完成連線的一側，然後您接受擱置的連線。 設定通常需要幾個工作日。 如需必要條件和設定詳細資料，請參閱[PrivateLink服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/privatelink-service)。
 
 #### 如何取得New Relic存取權？
 
@@ -351,7 +351,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 - **找不到Nerdlet：**&#x200B;應用程式可能未啟用，或您的使用者可能只有「基本」存取權。
 - **未設定專案，或帳戶擁有者無法存取專案：**&#x200B;請連絡您的Adobe客戶技術顧問(CTA)，或提交支援票證以取得設定協助。
 
-請參閱[無法在Adobe Commerce Cloud專案上存取New Relic](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account)。
+請參閱[無法在Adobe Commerce Cloud專案上存取New Relic](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-new-relic-for-adobe-commerce-cloud-account)。
 
 #### 我可以取得sudo或root存取權，或伺服器密碼嗎？
 
@@ -361,13 +361,13 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 沒有。 SSH存取需要具備環境角色的專案使用者。 如果廠商只需要傳輸檔案，請使用sFTP。
 
-請參閱[安全連線](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/secure-connections)。
+請參閱[安全連線](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/develop/secure-connections)。
 
 #### 為何無法透過SSH連線？
 
 檢查是否將使用者新增到在該環境中具有角色的專案，以及是否已設定多重驗證。 如果您剛剛新增SSH金鑰或使用者，請重新部署環境。
 
-請參閱新增使用者或SSH金鑰後遭拒[SSH存取](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-34043)。
+請參閱新增使用者或SSH金鑰後遭拒[SSH存取](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-34043)。
 
 ### &#x200B;9. 電子郵件(SendGrid)
 
@@ -377,7 +377,7 @@ Adobe為Pro測試、Pro生產和入門生產環境提供網域驗證Let』s Encr
 
 #### 電子郵件未送達。 我應檢查哪些專案？
 
-若要進行整合與入門測試，請使用Cloud Console的&#x200B;**啟用傳出電子郵件**&#x200B;設定：開啟您的專案，移至&#x200B;**環境**，選取環境，開啟&#x200B;**設定環境**，然後檢查切換按鈕。 此設定無法控制Pro Staging或Production （預設為啟用外寄電子郵件）；Cloud Console可能無法反映其實際狀態。 如果您需要Pro狀態確認，請聯絡Adobe Commerce支援。 請參閱[設定傳出電子郵件](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)。 確認寄件者地址使用您擁有的網域，且寄件者網域的DNS記錄已正確設定。 對於Pro Staging和Production，請確認支援提供的任何SendGrid驗證記錄都發佈在DNS中。
+若要進行整合與入門測試，請使用Cloud Console的&#x200B;**啟用傳出電子郵件**&#x200B;設定：開啟您的專案，移至&#x200B;**環境**，選取環境，開啟&#x200B;**設定環境**，然後檢查切換按鈕。 此設定無法控制Pro Staging或Production （預設為啟用外寄電子郵件）；Cloud Console可能無法反映其實際狀態。 如果您需要Pro狀態確認，請聯絡Adobe Commerce支援。 請參閱[設定傳出電子郵件](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/outgoing-emails)。 確認寄件者地址使用您擁有的網域，且寄件者網域的DNS記錄已正確設定。 對於Pro Staging和Production，請確認支援提供的任何SendGrid驗證記錄都發佈在DNS中。
 
 從環境中，傳送一封受控測試郵件至您可檢查的地址，然後檢閱收件匣和垃圾郵件資料夾：
 
@@ -389,7 +389,7 @@ php -r 'mail("your-address@example.com", "Test message", "This is a test email."
 
 如果問題持續發生，請使用環境、受影響的收件者地址、訊息主旨和大概的傳送時間提交支援票證。 支援人員可檢閱最近30天的SendGrid活動記錄。
 
-請參閱[SendGrid電子郵件服務](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/sendgrid)和[設定傳出電子郵件](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/project/outgoing-emails)。
+請參閱[SendGrid電子郵件服務](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/sendgrid)和[設定傳出電子郵件](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/project/outgoing-emails)。
 
 #### 我是否可取得過去30天的電子郵件記錄檔？
 
@@ -407,7 +407,7 @@ php -r 'mail("your-address@example.com", "Test message", "This is a test email."
 
 **郵件大小：**&#x200B;郵件總計限製為30 MB。 將附件保持在10 MB以下。
 
-檢視[超過SendGrid信用額度時未傳送的電子郵件](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-25701)、[SendGrid檔案限制](https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation)和[傳送給垃圾郵件的電子郵件](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-27596)。
+檢視[超過SendGrid信用額度時未傳送的電子郵件](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-25701)、[SendGrid檔案限制](https://experienceleague.adobe.com/zh-hant/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/sendgrid-file-limitation)和[傳送給垃圾郵件的電子郵件](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-27596)。
 
 ### &#x200B;10. 認證和部署
 
@@ -439,7 +439,7 @@ vendor/bin/ece-tools cron:disable
 vendor/bin/ece-tools cron:enable
 ```
 
-請參閱[Crons屬性](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)。
+請參閱[Crons屬性](https://experienceleague.adobe.com/zh-hant/docs/commerce-on-cloud/user-guide/configure/app/properties/crons-property)。
 
 ### &#x200B;11. 取得支援
 
@@ -453,4 +453,4 @@ vendor/bin/ece-tools cron:enable
 
 #### 如何取得有關計畫內維護的通知？
 
-在[status.adobe.com](https://status.adobe.com/help/proactivesubscriptions)訂閱主動通知，然後選取「Adobe Commerce」。
+在[status.adobe.com](https://status.adobe.com/zh-tw/help/proactivesubscriptions)訂閱主動通知，然後選取「Adobe Commerce」。
