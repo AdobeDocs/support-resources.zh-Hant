@@ -56,7 +56,7 @@ ht-degree: 1%
 - GenStudio
 - Workfront
 
-將任何其他產品指派給同盟來賓[失敗，未使用授權](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)。 若要給予外部合作夥伴其他產品，請使用提供適當授權權利的[替代上線方法](https://helpx.adobe.com/business/enterprise/users/users-and-groups/manage-users-individually.html)。
+將任何其他產品指派給同盟來賓[失敗，未使用授權](https://helpx.adobe.com/tw/business/enterprise/products-entitlements/manage-products/assign-products.html)。 若要給予外部合作夥伴其他產品，請使用提供適當授權權利的[替代上線方法](https://helpx.adobe.com/tw/business/enterprise/users/users-and-groups/manage-users-individually.html)。
 
 ## 同盟訪客存取的優點
 
@@ -121,9 +121,9 @@ IdP仍會是真相的來源。 外部合作夥伴必須先在組織IdP中擁有�
 
 加入同盟來賓映象加入一般同盟使用者：
 
-- **設定網域：**&#x200B;管理員[在Admin Console中設定訪客網域](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
+- **設定網域：**&#x200B;管理員[在Admin Console中設定訪客網域](https://helpx.adobe.com/tw/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
 - **加入使用者：**&#x200B;加入同盟來賓的方式與加入一般同盟使用者的方式相同。
-- **指派產品：**&#x200B;產品是以相同方式[指派](https://helpx.adobe.com/business/enterprise/products-entitlements/manage-products/assign-products.html)，但只能指派[支援的產品](#supported-products)。 不受支援的產品（例如Photoshop）會在不消費授權的情況下失敗。
+- **指派產品：**&#x200B;產品是以相同方式[指派](https://helpx.adobe.com/tw/business/enterprise/products-entitlements/manage-products/assign-products.html)，但只能指派[支援的產品](#supported-products)。 不受支援的產品（例如Photoshop）會在不消費授權的情況下失敗。
 - **傳送共同作業邀請：**&#x200B;邀請電子郵件包含擁有資產或執行個體的組織名稱，這可在使用者切換設定檔或帳戶時減少混淆。
 
 若要簡化同盟來賓的登入體驗，請考慮提供目錄特定的登入連結。 您可以在Admin Console中找到登入連結：
@@ -138,7 +138,7 @@ IdP仍會是真相的來源。 外部合作夥伴必須先在組織IdP中擁有�
 
 首次登入時，同盟來賓會驗證其電子郵件地址並同意加入邀請組織。 之後，他們會透過邀請公司（例如員工）的IdP登入，包括透過IdP啟動的登入。
 
-在標準Adobe登入頁面上輸入電子郵件地址不會開啟同盟來賓帳戶。 請改用[IdP起始的登入](https://helpx.adobe.com/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)或管理員的登入連結。
+在標準Adobe登入頁面上輸入電子郵件地址不會開啟同盟來賓帳戶。 請改用[IdP起始的登入](https://helpx.adobe.com/tw/business/enterprise/identity-sso/set-up-identity/idp-initiated-sso-login.html)或管理員的登入連結。
 
 當一個電子郵件地址連結到多個Adobe帳戶時，帳戶切換器會在登入後列出所有帳戶。 與設定檔切換不同，切換帳戶需要重新驗證，因為每個帳戶都有自己的同盟或驗證方法。
 
@@ -167,9 +167,9 @@ IdP仍會是真相的來源。 外部合作夥伴必須先在組織IdP中擁有�
 
 如果您已將外部合作夥伴加入組織，請更新這些帳戶，而不是建立新的同盟來賓帳戶。 這樣可以避免資產或資料遺失。
 
-如果您使用外部合作夥伴的原始電子郵件地址新增外部合作夥伴，則必須更新其驗證帳戶。 請參閱[變更使用者的身分型別](https://helpx.adobe.com/business/enterprise/manage-users/switch-user-identity.html)。
+如果您使用外部合作夥伴的原始電子郵件地址新增外部合作夥伴，則必須更新其驗證帳戶。 請參閱[變更使用者的身分型別](https://helpx.adobe.com/tw/business/enterprise/manage-users/switch-user-identity.html)。
 
-如果您將外部合作夥伴新增為Federated ID，其電子郵件地址與您宣告的網域不同，您必須更新其電子郵件地址。 如需詳細資訊，請參閱[編輯使用者詳細資料](https://helpx.adobe.com/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)。
+如果您將外部合作夥伴新增為Federated ID，其電子郵件地址與您宣告的網域不同，您必須更新其電子郵件地址。 如需詳細資訊，請參閱[編輯使用者詳細資料](https://helpx.adobe.com/tw/business/enterprise/manage-users/user-management-strategies/bulk-upload-users.html)。
 
 **為什麼我的同盟來賓的產品指派失敗？**
 
