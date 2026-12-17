@@ -56,8 +56,8 @@ ht-degree: 0%
 
 設定網域和目錄，以符合組織的驗證和安全要求。
 
-**將網域連結到目錄：**&#x200B;若要阻止網域上的使用者建立帳戶或使用組織電子郵件做為個人用途，[將網域連結到已啟用網域強制的目錄](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
+**將網域連結到目錄：**&#x200B;若要阻止網域上的使用者建立帳戶或使用組織電子郵件做為個人用途，[將網域連結到已啟用網域強制的目錄](https://helpx.adobe.com/tw/business/enterprise/directories-domains-access/directories-and-domains/add-domains-to-directories.html)。
 
-**將網域傳輸至其他目錄：**&#x200B;若要允許個人在一或多個網域上使用組織電子郵件，請[將網域傳輸至一個目標目錄](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)，然後關閉該目錄的網域強制執行。
+**將網域傳輸至其他目錄：**&#x200B;若要允許個人在一或多個網域上使用組織電子郵件，請[將網域傳輸至一個目標目錄](https://helpx.adobe.com/tw/business/enterprise/directories-domains-access/directories-and-domains/move-domains-across-directories.html)，然後關閉該目錄的網域強制執行。
 
-**允許自動建立帳戶：**&#x200B;若要讓使用者建立只有電子郵件地址的Federated ID，請同時啟用網域強制和[自動建立帳戶](https://helpx.adobe.com/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)。
+**允許自動建立帳戶：**&#x200B;若要讓使用者建立只有電子郵件地址的Federated ID，請同時啟用網域強制和[自動建立帳戶](https://helpx.adobe.com/tw/business/enterprise/directories-domains-access/directories-and-domains/enable-automatic-account-creation.html)。
