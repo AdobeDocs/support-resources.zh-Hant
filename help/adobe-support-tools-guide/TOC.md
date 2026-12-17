@@ -6,9 +6,9 @@ feature: Support
 type: Documentation
 index: true
 role: User, Admin
-source-git-commit: 4e5207091fcb0791a2ae238142c75f720c71f6ff
+source-git-commit: 43b0664b845b020bcd390bc77606df98bd7f6f37
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '411'
 ht-degree: 2%
 ---
 # Adobe支援與工具指南 {#adobe-support-tools-guide}
@@ -49,13 +49,15 @@ ht-degree: 2%
   - [下載稽核記錄和匯出報告](adobe-admin-console/download-audit-logs-and-export-reports.md)
   - [將現有使用者移轉至Adobe Admin Console](adobe-admin-console/migrate-existing-users-to-the-adobe-admin-console.md)
   - [將Frame.io使用者管理移轉至Admin Console](adobe-admin-console/migrate-user-management-to-the-adobe-admin-console.md)
+  - [同盟來賓存取](/help/adobe-support-tools-guide/adobe-admin-console/federated-guest-access.md)
+  - [受限驗證的網域強制執行](/help/adobe-support-tools-guide/adobe-admin-console/domain-enforcement-for-restricted-authentication.md)
 - Adobe Workfront支援 {#workfront}
   - [常見問題集](faq.md)
 - Adobe Commerce支援 {#adobe-commerce-support}
   - [Adobe Commerce支援概述](adobe-commerce-support/adobe-commerce-support-overview.md)
   - [雲端基礎結構上的Adobe Commerce常見問題集](adobe-commerce-support/adobe-commerce-on-cloud-infrastructure-faq.md)
   - Adobe Commerce假日整備 {#adobe-commerce-holiday-readiness}
-    - [概覽](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
+    - [概觀](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/holiday-readiness-overview.md)
     - [效能最佳化](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/performance-optimization.md)
     - [最佳實務和穩定性](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/best-practices-stability.md)
     - [監視和可觀察性](/help/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-holiday-readiness-overview/monitoring-observability.md)
