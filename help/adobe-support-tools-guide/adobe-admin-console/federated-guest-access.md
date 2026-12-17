@@ -36,7 +36,7 @@ ht-degree: 1%
 
 同盟訪客存取可讓企業管理員在Adobe Admin Console中載入外部機構、供應商和顧問人員，並使用適用於內部員工的相同SSO和安全性標準。
 
->[!I重要]
+>[ !I重要]
 >
 >同盟訪客存取僅適用於直接從Adobe購買企業計畫且至少擁有一個Active Federated目錄的組織。 如果組織符合這些條件，但Admin Console中缺少該功能，請聯絡[Adobe支援](https://adminconsole.adobe.com/support)。
 
