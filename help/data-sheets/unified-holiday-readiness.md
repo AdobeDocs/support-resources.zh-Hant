@@ -243,7 +243,7 @@ Adobe建議採取下列步驟，為假期準備Customer Journey Analytics執行�
 
 ### 準備進行擴展
 
-遵循[計畫和樞紐分析：2026年旺季的戰略方針](https://experienceleague.adobe.com/en/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}指南中的建議，該指南使用Adobe Commerce （和選用的Adobe Experience Cloud工具）提供可操作的策略，以幫助您規劃、樞紐分析並在一年中最繁忙的時段提供傑出的客戶體驗。
+遵循[計畫和樞紐分析：2026年旺季的戰略方針](https://experienceleague.adobe.com/zh-hant/perspectives/planning-and-pivoting-a-strategic-approach-to-peak-season-2026){target="_blank"}指南中的建議，該指南使用Adobe Commerce （和選用的Adobe Experience Cloud工具）提供可操作的策略，以幫助您規劃、樞紐分析並在一年中最繁忙的時段提供傑出的客戶體驗。
 
 ### 最佳做法
 
